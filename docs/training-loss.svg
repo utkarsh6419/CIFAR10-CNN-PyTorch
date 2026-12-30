@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 348" width="940" height="348" role="img" aria-labelledby="title desc">
+  <title id="title">Training loss by epoch</title>
+  <desc id="desc">The mean cross-entropy loss falls from 0.7556 to 0.1135 over ten logged epochs.</desc>
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity=".23"/>
+      <stop offset="100%" stop-color="#0d9488" stop-opacity=".02"/>
+    </linearGradient>
+  </defs>
+  <rect width="940" height="348" rx="14" fill="#f6f9fa"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="30" y="39" font-size="22" font-weight="bold" fill="#122f40">Training loss</text>
+    <text x="907" y="38" text-anchor="end" font-size="15" fill="#415b6a">Mean cross-entropy per batch</text>
+    <path d="M81 80.0 H908" stroke="#d6e1e5"/>
+    <text x="56" y="85.0" text-anchor="end" font-size="15" fill="#425b67">0.8</text>
+    <path d="M81 131.0 H908" stroke="#d6e1e5"/>
+    <text x="56" y="136.0" text-anchor="end" font-size="15" fill="#425b67">0.6</text>
+    <path d="M81 182.0 H908" stroke="#d6e1e5"/>
+    <text x="56" y="187.0" text-anchor="end" font-size="15" fill="#425b67">0.4</text>
+    <path d="M81 233.0 H908" stroke="#d6e1e5"/>
+    <text x="56" y="238.0" text-anchor="end" font-size="15" fill="#425b67">0.2</text>
+    <path d="M81 284.0 H908" stroke="#d6e1e5"/>
+    <text x="56" y="289.0" text-anchor="end" font-size="15" fill="#425b67">0.0</text>
+    <polygon points="81,284 81.00,91.33 165.44,122.80 249.89,149.03 334.33,174.80 418.78,195.54 503.22,212.83 587.67,229.98 672.11,240.01 756.56,249.56 841.00,255.07 841,284" fill="url(#wash)"/>
+    <polyline points="81.00,91.33 165.44,122.80 249.89,149.03 334.33,174.80 418.78,195.54 503.22,212.83 587.67,229.98 672.11,240.01 756.56,249.56 841.00,255.07" stroke="#08796e" fill="none" stroke-width="3.4" stroke-linejoin="round"/>
+    <circle cx="81.00" cy="91.33" r="4.6" fill="#ffffff" stroke="#08796e" stroke-width="2.7"><title>Epoch 1 – 0.755587</title></circle>
+    <text x="81.00" y="308" text-anchor="middle" font-size="15" fill="#425b67">1</text>
+    <circle cx="165.44" cy="122.80" r="4.6" fill="#ffffff" stroke="#08796e" stroke-width="2.7"><title>Epoch 2 – 0.632154</title></circle>
+    <text x="165.44" y="308" text-anchor="middle" font-size="15" fill="#425b67">2</text>
+    <circle cx="249.89" cy="149.03" r="4.6" fill="#ffffff" stroke="#08796e" stroke-width="2.7"><title>Epoch 3 – 0.529312</title></circle>
+    <text x="249.89" y="308" text-anchor="middle" font-size="15" fill="#425b67">3</text>
+    <circle cx="334.33" cy="174.80" r="4.6" fill="#ffffff" stroke="#08796e" stroke-width="2.7"><title>Epoch 4 – 0.428220</title></circle>
+    <text x="334.33" y="308" text-anchor="middle" font-size="15" fill="#425b67">4</text>
+    <circle cx="418.78" cy="195.54" r="4.6" fill="#ffffff" stroke="#08796e" stroke-width="2.7"><title>Epoch 5 – 0.346897</title></circle>
+    <text x="418.78" y="308" text-anchor="middle" font-size="15" fill="#425b67">5</text>
+    <circle cx="503.22" cy="212.83" r="4.6" fill="#ffffff" stroke="#08796e" stroke-width="2.7"><title>Epoch 6 – 0.279112</title></circle>
+    <text x="503.22" y="308" text-anchor="middle" font-size="15" fill="#425b67">6</text>
+    <circle cx="587.67" cy="229.98" r="4.6" fill="#ffffff" stroke="#08796e" stroke-width="2.7"><title>Epoch 7 – 0.211829</title></circle>
+    <text x="587.67" y="308" text-anchor="middle" font-size="15" fill="#425b67">7</text>
+    <circle cx="672.11" cy="240.01" r="4.6" fill="#ffffff" stroke="#08796e" stroke-width="2.7"><title>Epoch 8 – 0.172494</title></circle>
+    <text x="672.11" y="308" text-anchor="middle" font-size="15" fill="#425b67">8</text>
+    <circle cx="756.56" cy="249.56" r="4.6" fill="#ffffff" stroke="#08796e" stroke-width="2.7"><title>Epoch 9 – 0.135045</title></circle>
+    <text x="756.56" y="308" text-anchor="middle" font-size="15" fill="#425b67">9</text>
+    <circle cx="841.00" cy="255.07" r="4.6" fill="#ffffff" stroke="#08796e" stroke-width="2.7"><title>Epoch 10 – 0.113452</title></circle>
+    <text x="841.00" y="308" text-anchor="middle" font-size="15" fill="#425b67">10</text>
+    <text x="91.00" y="81.3" font-weight="bold" font-size="16" fill="#075c55">0.7556</text>
+    <text x="851.00" y="245.1" font-weight="bold" font-size="16" fill="#075c55">0.1135</text>
+    <text x="461" y="335" text-anchor="middle" font-size="15" fill="#425b67">Epoch</text>
+  </g>
+</svg>

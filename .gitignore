@@ -1,0 +1,25 @@
+# CIFAR-10 downloads and extracted batches
+data/
+cifar-10-batches-py/
+cifar-10-python.tar.gz
+data_batch_*
+test_batch
+batches.meta
+
+# Local environments and notebook state
+.venv/
+venv/
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local training artifacts
+*.pt
+*.pth
+checkpoints/
+runs/
